@@ -38,7 +38,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/oss-light.svg" />
-    <img alt="Open source: 87 merged and 9 in review pull requests" src="assets/oss-light.svg" width="100%" />
+    <img alt="Open source: 86 merged and 9 in review pull requests" src="assets/oss-light.svg" width="100%" />
   </picture>
 </a>
 
@@ -49,7 +49,6 @@
 
 | Status | Project | Pull request | Date |
 |---|---|---|---|
-| Merged | [BareMetalVI/BareMetalVI](https://github.com/BareMetalVI/BareMetalVI) | [#889](https://github.com/BareMetalVI/BareMetalVI/pull/889) A page-table rebuild whose words are unchanged keeps the current table (#8) | 2026-12-02 |
 | Merged | [papra-hq/papra](https://github.com/papra-hq/papra) | [#1521](https://github.com/papra-hq/papra/pull/1521) Say what the memory persistence driver costs on restart | 2026-11-26 |
 | Merged | [growthbook/growthbook](https://github.com/growthbook/growthbook) | [#7023](https://github.com/growthbook/growthbook/pull/7023) Remove deleted features and experiments from watch lists | 2026-11-06 |
 | Merged | [Dokploy/website](https://github.com/Dokploy/website) | [#183](https://github.com/Dokploy/website/pull/183) Target the dokploy container in the auth secret migration script | 2026-10-26 |
