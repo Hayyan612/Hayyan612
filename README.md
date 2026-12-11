@@ -38,7 +38,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/oss-light.svg" />
-    <img alt="Open source: 87 merged and 9 in review pull requests" src="assets/oss-light.svg" width="100%" />
+    <img alt="Open source: 88 merged and 8 in review pull requests" src="assets/oss-light.svg" width="100%" />
   </picture>
 </a>
 
@@ -49,6 +49,7 @@
 
 | Status | Project | Pull request | Date |
 |---|---|---|---|
+| Merged | [makeplane/plane](https://github.com/makeplane/plane) | [#9842](https://github.com/makeplane/plane/pull/9842) Honour MINIO_ENDPOINT_SSL when building export presigned URLs | 2026-12-11 |
 | Merged | [BareMetalVI/BareMetalVI](https://github.com/BareMetalVI/BareMetalVI) | [#889](https://github.com/BareMetalVI/BareMetalVI/pull/889) A page-table rebuild whose words are unchanged keeps the current table (#8) | 2026-12-02 |
 | Merged | [papra-hq/papra](https://github.com/papra-hq/papra) | [#1521](https://github.com/papra-hq/papra/pull/1521) Say what the memory persistence driver costs on restart | 2026-11-26 |
 | Merged | [growthbook/growthbook](https://github.com/growthbook/growthbook) | [#7023](https://github.com/growthbook/growthbook/pull/7023) Remove deleted features and experiments from watch lists | 2026-11-06 |
@@ -144,7 +145,6 @@
 | In review | [papra-hq/papra](https://github.com/papra-hq/papra) | [#1522](https://github.com/papra-hq/papra/pull/1522) Declare api key permissions on restore and trash routes | 2026-09-16 |
 | In review | [SigNoz/signoz](https://github.com/SigNoz/signoz) | [#12878](https://github.com/SigNoz/signoz/pull/12878) Accumulate log pages with a functional state update | 2026-09-16 |
 | In review | [SigNoz/signoz](https://github.com/SigNoz/signoz) | [#12877](https://github.com/SigNoz/signoz/pull/12877) Remove unused Manager.Pause method | 2026-09-16 |
-| In review | [makeplane/plane](https://github.com/makeplane/plane) | [#9842](https://github.com/makeplane/plane/pull/9842) Honour MINIO_ENDPOINT_SSL when building export presigned URLs | 2026-09-16 |
 
 </details>
 
