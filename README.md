@@ -38,7 +38,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/oss-light.svg" />
-    <img alt="Open source: 88 merged and 8 in review pull requests" src="assets/oss-light.svg" width="100%" />
+    <img alt="Open source: 89 merged and 7 in review pull requests" src="assets/oss-light.svg" width="100%" />
   </picture>
 </a>
 
@@ -49,6 +49,7 @@
 
 | Status | Project | Pull request | Date |
 |---|---|---|---|
+| Merged | [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | [#5984](https://github.com/Dokploy/dokploy/pull/5984) Write the compose file directly instead of inlining it in the deploy script | 2026-12-14 |
 | Merged | [makeplane/plane](https://github.com/makeplane/plane) | [#9842](https://github.com/makeplane/plane/pull/9842) Honour MINIO_ENDPOINT_SSL when building export presigned URLs | 2026-12-11 |
 | Merged | [BareMetalVI/BareMetalVI](https://github.com/BareMetalVI/BareMetalVI) | [#889](https://github.com/BareMetalVI/BareMetalVI/pull/889) A page-table rebuild whose words are unchanged keeps the current table (#8) | 2026-12-02 |
 | Merged | [papra-hq/papra](https://github.com/papra-hq/papra) | [#1521](https://github.com/papra-hq/papra/pull/1521) Say what the memory persistence driver costs on restart | 2026-11-26 |
@@ -137,7 +138,6 @@
 | Merged | [CetizionVerifica/ESG-lite_FE](https://github.com/CetizionVerifica/ESG-lite_FE) | [#29](https://github.com/CetizionVerifica/ESG-lite_FE/pull/29) Feat/sheet cycle 2 | 2026-03-19 |
 | Merged | [CetizionVerifica/python_AI_service](https://github.com/CetizionVerifica/python_AI_service) | [#9](https://github.com/CetizionVerifica/python_AI_service/pull/9) Feat/sheet cycle 2 | 2026-03-19 |
 | Merged | [CetizionVerifica/ESG-lite](https://github.com/CetizionVerifica/ESG-lite) | [#18](https://github.com/CetizionVerifica/ESG-lite/pull/18) Feat/sheet cycle 2 | 2026-03-19 |
-| In review | [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | [#5984](https://github.com/Dokploy/dokploy/pull/5984) Write the compose file directly instead of inlining it in the deploy script | 2026-11-12 |
 | In review | [CetizionVerifica/cetizion-tracker](https://github.com/CetizionVerifica/cetizion-tracker) | [#230](https://github.com/CetizionVerifica/cetizion-tracker/pull/230) No attachment of any message was ever stored | 2026-10-08 |
 | In review | [growthbook/growthbook](https://github.com/growthbook/growthbook) | [#7024](https://github.com/growthbook/growthbook/pull/7024) Reject cron update schedules that run more than once an hour | 2026-09-17 |
 | In review | [Dokploy/website](https://github.com/Dokploy/website) | [#184](https://github.com/Dokploy/website/pull/184) Explain intermittent Bad Gateway for Next.js standalone in Compose | 2026-09-16 |
